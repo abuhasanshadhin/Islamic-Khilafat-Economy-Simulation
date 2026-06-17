@@ -3,7 +3,6 @@
 Thumbs.db
 
 # Editor directories
-.vscode/
 .idea/
 
 # Logs
@@ -11,5 +10,5 @@ Thumbs.db
 npm-debug.log*
 
 # Environment variables (root-level, if any)
-.env
-.env.local
+config.bat
+node_modules
